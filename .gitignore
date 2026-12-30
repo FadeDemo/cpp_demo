@@ -10,3 +10,10 @@
 **/cmake-build-debug
 /build
 /.vscode
+/.agent-tmp/
+
+# Local Obsidian state
+/notes/.obsidian/app.json
+/notes/.obsidian/core-plugins.json
+/notes/.obsidian/graph.json
+/notes/.obsidian/workspace*.json
