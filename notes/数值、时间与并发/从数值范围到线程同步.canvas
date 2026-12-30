@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "3042ef4168180772",
+      "type": "group",
+      "label": "数值计算",
+      "x": -35,
+      "y": -35,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "8385a7b4cc632962",
+      "type": "file",
+      "file": "数值、时间与并发/数值范围与极值.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "ec801300d0239a2f",
+      "type": "file",
+      "file": "数值、时间与并发/最大公约数与最小公倍数.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "12d36589002e1503",
+      "type": "file",
+      "file": "数值、时间与并发/数学函数与复数.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "1fc536b100aa63c0",
+      "type": "group",
+      "label": "测量和同步",
+      "x": -35,
+      "y": 440,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "102e2a22846d13cc",
+      "type": "file",
+      "file": "数值、时间与并发/时钟、时间点与时长.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "012830b38165e68d",
+      "type": "file",
+      "file": "数值、时间与并发/线程启动与互斥锁.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "47bb6bba61379f98",
+      "type": "file",
+      "file": "数值、时间与并发/互斥锁与递归加锁.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    }
+  ],
+  "edges": [
+    {
+      "id": "d12f5eb3d9080694",
+      "fromNode": "8385a7b4cc632962",
+      "toNode": "ec801300d0239a2f",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "整数运算"
+    },
+    {
+      "id": "cd20b36759d667c0",
+      "fromNode": "ec801300d0239a2f",
+      "toNode": "12d36589002e1503",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "浮点与复数"
+    },
+    {
+      "id": "ecca61333ff6bc5f",
+      "fromNode": "102e2a22846d13cc",
+      "toNode": "012830b38165e68d",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "启动线程"
+    },
+    {
+      "id": "de6e11d60bb17842",
+      "fromNode": "012830b38165e68d",
+      "toNode": "47bb6bba61379f98",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "保护共享状态"
+    }
+  ]
+}

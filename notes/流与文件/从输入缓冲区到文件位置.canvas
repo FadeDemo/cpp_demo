@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "3f62fb920aea62ba",
+      "type": "group",
+      "label": "文本输入与输出",
+      "x": -35,
+      "y": -35,
+      "width": 2360,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "502fb2e6d8dc9ca2",
+      "type": "file",
+      "file": "流与文件/标准流与字符读写.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "5210059cc3dd5921",
+      "type": "file",
+      "file": "流与文件/输入状态与逐行读取.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "e4984193b5f3f869",
+      "type": "file",
+      "file": "流与文件/字符串流与格式化.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "33841a2e31880651",
+      "type": "file",
+      "file": "流与文件/数字输出与流格式.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "ae87c57853691d65",
+      "type": "group",
+      "label": "定位文件",
+      "x": -35,
+      "y": 440,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "ec9a35b7b0852235",
+      "type": "file",
+      "file": "流与文件/路径拆分与扩展名.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "65857cbced0b66e3",
+      "type": "file",
+      "file": "流与文件/文件流的打开与关闭.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "7ca7bef318ee2a24",
+      "type": "file",
+      "file": "流与文件/文件位置与流缓冲区.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1a8b93cb3aa76c67",
+      "fromNode": "502fb2e6d8dc9ca2",
+      "toNode": "5210059cc3dd5921",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "处理流状态"
+    },
+    {
+      "id": "3551e3e35873f879",
+      "fromNode": "5210059cc3dd5921",
+      "toNode": "e4984193b5f3f869",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "解析字段"
+    },
+    {
+      "id": "933bad4871341c1a",
+      "fromNode": "e4984193b5f3f869",
+      "toNode": "33841a2e31880651",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "排版输出"
+    },
+    {
+      "id": "7dcd8bf5702bea38",
+      "fromNode": "ec9a35b7b0852235",
+      "toNode": "65857cbced0b66e3",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "打开"
+    },
+    {
+      "id": "9239d828be81ca2e",
+      "fromNode": "65857cbced0b66e3",
+      "toNode": "7ca7bef318ee2a24",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "定位与读取"
+    }
+  ]
+}

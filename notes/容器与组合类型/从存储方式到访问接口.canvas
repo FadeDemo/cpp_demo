@@ -1,0 +1,156 @@
+{
+  "nodes": [
+    {
+      "id": "67f7e12e5ec24e90",
+      "type": "group",
+      "label": "顺序与访问",
+      "x": -35,
+      "y": -35,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "9c33e38567428b5b",
+      "type": "file",
+      "file": "容器与组合类型/数组、双端队列与链表.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "c4d1f638109b4a38",
+      "type": "file",
+      "file": "容器与组合类型/容器大小与就地构造.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "6f771cc2eca03590",
+      "type": "file",
+      "file": "容器与组合类型/栈、队列与优先队列.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "aaa60072171aeda9",
+      "type": "group",
+      "label": "按键检索",
+      "x": -35,
+      "y": 440,
+      "width": 1132,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "3b0bdaf08d56d408",
+      "type": "file",
+      "file": "容器与组合类型/有序集合与映射.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "45f30acfd82ac443",
+      "type": "file",
+      "file": "容器与组合类型/哈希容器与自定义键.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "b91ffbe2c21c0bcd",
+      "type": "group",
+      "label": "组织结果",
+      "x": -35,
+      "y": 915,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "23092fae535ff411",
+      "type": "file",
+      "file": "容器与组合类型/固定长度位集.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "1aca43c09109e049",
+      "type": "file",
+      "file": "容器与组合类型/pair、tuple 与结构化绑定.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "019ab748573ea150",
+      "type": "file",
+      "file": "容器与组合类型/可选值与类型安全联合.md",
+      "x": 1228,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9a97ac42643b1860",
+      "fromNode": "9c33e38567428b5b",
+      "toNode": "c4d1f638109b4a38",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "调整容量"
+    },
+    {
+      "id": "be56cf06e399c74e",
+      "fromNode": "c4d1f638109b4a38",
+      "toNode": "6f771cc2eca03590",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "限制访问顺序"
+    },
+    {
+      "id": "125ca8ff90a0067b",
+      "fromNode": "3b0bdaf08d56d408",
+      "toNode": "45f30acfd82ac443",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "改用哈希"
+    },
+    {
+      "id": "a8f782f640571afc",
+      "fromNode": "23092fae535ff411",
+      "toNode": "1aca43c09109e049",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "组合字段"
+    },
+    {
+      "id": "5df3b416aa7805ca",
+      "fromNode": "1aca43c09109e049",
+      "toNode": "019ab748573ea150",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "表达缺失"
+    }
+  ]
+}

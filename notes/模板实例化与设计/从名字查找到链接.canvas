@@ -1,0 +1,266 @@
+{
+  "nodes": [
+    {
+      "id": "d20b4cbf9226bc5c",
+      "type": "group",
+      "label": "编译与链接",
+      "x": -35,
+      "y": -35,
+      "width": 2360,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "e6572ada1e8e85a3",
+      "type": "file",
+      "file": "模板实例化与设计/依赖名称与两阶段查找.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "341eb072592939f0",
+      "type": "file",
+      "file": "模板实例化与设计/typename 与 template 消歧.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "cec9a2e8e82417d4",
+      "type": "file",
+      "file": "模板实例化与设计/实例化时机与实例化点.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "c64cced645e4e222",
+      "type": "file",
+      "file": "模板实例化与设计/模板定义与显式实例化.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "6ff357d172f032e3",
+      "type": "group",
+      "label": "定制模板",
+      "x": -35,
+      "y": 440,
+      "width": 2360,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "0db5a61fc405aa81",
+      "type": "file",
+      "file": "模板实例化与设计/全特化与偏特化.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "95ae38b0a86a0acb",
+      "type": "file",
+      "file": "模板实例化与设计/成员模板与友元.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "bd6d78346f84e181",
+      "type": "file",
+      "file": "模板实例化与设计/CRTP 与对象计数.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "681b66b4bd083840",
+      "type": "file",
+      "file": "模板实例化与设计/混合类与参数化继承.md",
+      "x": 1842,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "feadf9e1273f5a95",
+      "type": "group",
+      "label": "类型计算",
+      "x": -35,
+      "y": 915,
+      "width": 2360,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "afd77afd6ba36cc4",
+      "type": "file",
+      "file": "模板实例化与设计/类型分类与数组维度.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "8a98dd88a35f9212",
+      "type": "file",
+      "file": "模板实例化与设计/类型变换与调用结果.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "eb38db8bd7a00721",
+      "type": "file",
+      "file": "模板实例化与设计/别名模板与变量模板.md",
+      "x": 1228,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "5920bd6cf7f41075",
+      "type": "file",
+      "file": "模板实例化与设计/类型特征与标签分派.md",
+      "x": 1842,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "36b4b7c8b3987341",
+      "type": "group",
+      "label": "可用性检查",
+      "x": -35,
+      "y": 1390,
+      "width": 1132,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "3b924e57f57352c0",
+      "type": "file",
+      "file": "模板实例化与设计/构造、赋值与交换的类型检查.md",
+      "x": 0,
+      "y": 1425,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "6419459ddc1cb58a",
+      "type": "file",
+      "file": "模板实例化与设计/替换失败与约束.md",
+      "x": 614,
+      "y": 1425,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5b376a39fd9b7be7",
+      "fromNode": "e6572ada1e8e85a3",
+      "toNode": "341eb072592939f0",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "消除歧义"
+    },
+    {
+      "id": "a0047e8f82093592",
+      "fromNode": "341eb072592939f0",
+      "toNode": "cec9a2e8e82417d4",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "实例化"
+    },
+    {
+      "id": "8f7fb159e3bddcda",
+      "fromNode": "cec9a2e8e82417d4",
+      "toNode": "c64cced645e4e222",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "提供定义"
+    },
+    {
+      "id": "bd063971ad986e40",
+      "fromNode": "0db5a61fc405aa81",
+      "toNode": "95ae38b0a86a0acb",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "声明成员"
+    },
+    {
+      "id": "d04f3113bfb58551",
+      "fromNode": "95ae38b0a86a0acb",
+      "toNode": "bd6d78346f84e181",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "传入派生类"
+    },
+    {
+      "id": "a0781c9466f9b239",
+      "fromNode": "bd6d78346f84e181",
+      "toNode": "681b66b4bd083840",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "组合基类"
+    },
+    {
+      "id": "e5cb2195f697e770",
+      "fromNode": "afd77afd6ba36cc4",
+      "toNode": "8a98dd88a35f9212",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "变换类型"
+    },
+    {
+      "id": "2ba6d3449348e6e4",
+      "fromNode": "8a98dd88a35f9212",
+      "toNode": "eb38db8bd7a00721",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "命名结果"
+    },
+    {
+      "id": "ada7af447982aa10",
+      "fromNode": "eb38db8bd7a00721",
+      "toNode": "5920bd6cf7f41075",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "选择重载"
+    },
+    {
+      "id": "b88b5cf68b46ff9d",
+      "fromNode": "3b924e57f57352c0",
+      "toNode": "6419459ddc1cb58a",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "约束候选"
+    }
+  ]
+}

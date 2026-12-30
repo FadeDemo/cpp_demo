@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "055cd9ded5c3a19f",
+      "type": "group",
+      "label": "传播路径",
+      "x": -35,
+      "y": -35,
+      "width": 1746,
+      "height": 414,
+      "color": "#138778"
+    },
+    {
+      "id": "c5859497c14160a6",
+      "type": "file",
+      "file": "异常与资源/抛出、捕获与重新抛出.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#138778"
+    },
+    {
+      "id": "77b5f24f61f7425a",
+      "type": "file",
+      "file": "异常与资源/栈展开与 RAII.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#138778"
+    },
+    {
+      "id": "4e82685ed9002c55",
+      "type": "file",
+      "file": "异常与资源/noexcept 与异常规范.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#138778"
+    }
+  ],
+  "edges": [
+    {
+      "id": "576abad4f11ad39f",
+      "fromNode": "c5859497c14160a6",
+      "toNode": "77b5f24f61f7425a",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "清理局部资源"
+    },
+    {
+      "id": "baca013ed423c26a",
+      "fromNode": "77b5f24f61f7425a",
+      "toNode": "4e82685ed9002c55",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "检查异常边界"
+    }
+  ]
+}

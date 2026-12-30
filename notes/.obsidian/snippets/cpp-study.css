@@ -1,0 +1,193 @@
+/* C++ · scoped to the notebook's home pages and reading notes */
+:is(.cpp-home, .cpp-guide) {
+  --file-line-width: 850px;
+  --h1-size: 1.62em;
+  --h2-size: 1.23em;
+  --h3-size: 1.06em;
+  --heading-spacing: 1.65rem;
+  --link-color: light-dark(#155a9b, #98cfff);
+  --link-color-hover: light-dark(#0c416e, #c6ebff);
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+}
+:is(.cpp-home, .cpp-guide) .inline-title,
+:is(.cpp-home, .cpp-guide).markdown-preview-view .metadata-container,
+.cpp-home .internal-query-header {
+  display: none;
+}
+
+.cpp-home .internal-query {
+  padding: 0;
+  border: 0;
+}
+.cpp-home .callout[data-callout="cpp-hero"] {
+  --callout-icon: lucide-box;
+  --callout-color: 165, 243, 228;
+  --bold-color: white;
+  background: linear-gradient(118deg, #102641 10%, #183a64 67%, #244e82);
+  border: 1px solid #a0cdff25;
+  padding: 24px 28px;
+  border-radius: 18px;
+  isolation: isolate;
+  position: relative;
+  container-type: inline-size;
+}
+.cpp-home [data-callout="cpp-hero"]::after {
+  position: absolute;
+  content: "";
+  inset: 0 0 0 48%;
+  z-index: -1;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20368%20176%22%3E%3Cdefs%3E%3Cpattern%20width%3D%2216%22%20height%3D%2216%22%20id%3D%22p%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20fill%3D%22%23B2DFFC%22%20opacity%3D%22.27%22%20d%3D%22M0%200h2v2H0z%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23p)%22%20d%3D%22M0%200h368v176H0z%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20stroke%3D%22%239AC6FC%22%20stroke-width%3D%221.4%22%20opacity%3D%22.72%22%3E%3Cpath%20d%3D%22m206%2021%2062%2034v68l-62%2033-62-33V55zM144%2055l62%2034%2062-34M206%2089v67%22%2F%3E%3Cpath%20d%3D%22m206%2021%2062%2034-62%2034-62-34z%22%20fill%3D%22%23619FE8%22%20fill-opacity%3D%22.45%22%2F%3E%3Cpath%20d%3D%22m206%2089%2062-34v68l-62%2033z%22%20fill%3D%22%23102C5E%22%20fill-opacity%3D%22.74%22%2F%3E%3Cpath%20d%3D%22M48%20117h47l33-18h16m124-22h31l23-16h24M81%2055h63m124%2068h64%22%20stroke-dasharray%3D%224%204%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22m183%2043-19%2012%2019%2011m46-23%2019%2012-19%2011m-32%204%2018-30%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke%3D%22%23DEFEFF%22%2F%3E%3Cpath%20d%3D%22M220%20115l14-8m-7-5v18m11-15%2014-8m-7-5v18%22%20stroke%3D%22%2398FFE0%22%20stroke-width%3D%223.8%22%20stroke-linecap%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23A5F3E4%22%20stroke%3D%22%231D406B%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2281%22%20cy%3D%2255%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22144%22%20cy%3D%22123%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22268%22%20cy%3D%2255%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22331%22%20cy%3D%22123%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E")
+    right center / contain no-repeat;
+  mask-image: linear-gradient(90deg, transparent, black 30%);
+}
+.cpp-home [data-callout="cpp-hero"] .callout-title {
+  font: 600 12px/1.6 var(--font-monospace);
+  letter-spacing: 0.13em;
+  color: #a5f3e4;
+}
+.cpp-home [data-callout="cpp-hero"] p {
+  margin: 0;
+}
+.cpp-home [data-callout="cpp-hero"] strong {
+  display: block;
+  font-weight: 700;
+  font-size: clamp(1.4em, 5cqi, 2em);
+  color: #fff;
+  margin: 0.28em 0 0.48em;
+}
+.cpp-home [data-callout="cpp-hero"] a.internal-link {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 8px;
+  margin: 2px 0;
+  color: white;
+  font-size: 0.86em;
+  background: #0c234692;
+  border: 1px solid #b7dcff80;
+}
+.cpp-home [data-callout="cpp-hero"] a.internal-link:first-child {
+  background: #a5f3e4;
+  color: #102641;
+  font-weight: 600;
+}
+.cpp-home [data-callout="cpp-hero"] a.internal-link:is(:hover, :focus-visible) {
+  color: #102641;
+  background: white;
+}
+.cpp-home .callout[data-callout-metadata="blue"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 56, 121, 198;
+}
+.cpp-home .callout[data-callout-metadata="teal"] {
+  --callout-icon: lucide-boxes;
+  --callout-color: 19, 135, 120;
+}
+.cpp-home .callout[data-callout-metadata="violet"] {
+  --callout-icon: lucide-code-xml;
+  --callout-color: 132, 90, 194;
+}
+.cpp-home .callout[data-callout-metadata="amber"] {
+  --callout-icon: lucide-library;
+  --callout-color: 181, 116, 25;
+}
+.cpp-home .callout[data-callout-metadata="rose"] {
+  --callout-icon: lucide-terminal;
+  --callout-color: 188, 81, 109;
+}
+.cpp-home :is([data-callout="cpp-topic"], [data-callout="cpp-link"]) {
+  position: relative;
+  border-radius: 12px;
+  border: 1px solid rgba(var(--callout-color), 0.22);
+  border-inline-start: 4px solid rgb(var(--callout-color));
+  background: rgba(var(--callout-color), 0.055);
+  padding: 13px 18px;
+  transition: background-color 0.15s;
+}
+.cpp-home
+  :is([data-callout="cpp-topic"], [data-callout="cpp-link"]):is(
+    :hover,
+    :focus-within
+  ) {
+  background: rgba(var(--callout-color), 0.11);
+}
+.cpp-home .callout-title-inner a.internal-link {
+  color: var(--text-normal);
+  font-size: 1.05em;
+}
+.cpp-home.markdown-preview-view
+  :is([data-callout="cpp-topic"], [data-callout="cpp-link"])
+  .callout-title-inner
+  a::after {
+  position: absolute;
+  content: "";
+  inset: 0;
+}
+.cpp-home .callout-content a {
+  position: relative;
+  z-index: 1;
+}
+.cpp-home :is([data-callout="cpp-topic"], [data-callout="cpp-link"]) p {
+  margin: 0.32em 0 0;
+  font-size: 0.94em;
+}
+.cpp-guide .image-embed img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+.cpp-guide .callout[data-callout="example"] {
+  --callout-icon: lucide-images;
+}
+.cpp-guide .callout-content p:has(.image-embed) {
+  margin: 0.7em 0;
+}
+.cpp-guide .callout[data-callout="cpp-strip"] {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.cpp-guide [data-callout="cpp-strip"] .callout-title {
+  display: none;
+}
+.cpp-guide [data-callout="cpp-strip"] .callout-content p {
+  display: grid;
+  grid-template-columns: 100%;
+  margin: 0;
+  gap: 0;
+  line-height: 0;
+}
+.cpp-guide
+  [data-callout="cpp-strip"][data-callout-metadata="wide"]
+  .callout-content
+  p {
+  grid-template-columns: 80.808% 19.192%;
+}
+.cpp-guide [data-callout="cpp-strip"] .image-embed img {
+  display: block;
+  width: 100%;
+  border-radius: 0;
+}
+.cpp-guide pre code {
+  white-space: pre;
+}
+.cpp-guide pre {
+  overflow-x: auto;
+}
+.cpp-guide table {
+  font-size: 0.94em;
+}
+@container (max-width: 490px) {
+  .cpp-home [data-callout="cpp-hero"] strong {
+    text-shadow: 0 1px 4px #102641;
+  }
+}
+@media (max-width: 640px) {
+  .cpp-home .callout[data-callout="cpp-hero"] {
+    padding: 18px;
+  }
+  .cpp-home [data-callout="cpp-hero"]::after {
+    opacity: 0.3;
+  }
+}

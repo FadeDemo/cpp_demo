@@ -1,0 +1,210 @@
+{
+  "nodes": [
+    {
+      "id": "ba7f8cfae43d6366",
+      "type": "group",
+      "label": "模板接口",
+      "x": -35,
+      "y": -35,
+      "width": 2360,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "2d038caccda53865",
+      "type": "file",
+      "file": "模板实参与推导/模板形参与模板实参.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "581a68abd18df281",
+      "type": "file",
+      "file": "模板实参与推导/非类型模板参数.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "f1024d4500768347",
+      "type": "file",
+      "file": "模板实参与推导/默认实参与模板模板参数.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "691bd45966dbf995",
+      "type": "file",
+      "file": "模板实参与推导/类模板实参推导与推导指引.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "40f65e3742fb6140",
+      "type": "group",
+      "label": "函数调用",
+      "x": -35,
+      "y": 440,
+      "width": 2360,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "3846b2affefe5650",
+      "type": "file",
+      "file": "模板实参与推导/函数模板实参推导.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "63f37af076346cfa",
+      "type": "file",
+      "file": "模板实参与推导/按值传递与类型退化.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "5e36bd36fc2bda79",
+      "type": "file",
+      "file": "模板实参与推导/转发引用与完美转发.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "41d733a5430510bd",
+      "type": "file",
+      "file": "模板实参与推导/模板重载与偏序.md",
+      "x": 1842,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "5b0dadaea2b58c54",
+      "type": "group",
+      "label": "可变参数",
+      "x": -35,
+      "y": 915,
+      "width": 1746,
+      "height": 414,
+      "color": "#845AC2"
+    },
+    {
+      "id": "24808a804ab9eb8f",
+      "type": "file",
+      "file": "模板实参与推导/参数包与展开模式.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "289079f0dcadba99",
+      "type": "file",
+      "file": "模板实参与推导/整数序列与下标包.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    },
+    {
+      "id": "60fdc9c7cf2f96ef",
+      "type": "file",
+      "file": "模板实参与推导/折叠表达式与包长度.md",
+      "x": 1228,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#845AC2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "40ad126b6e53dba0",
+      "fromNode": "2d038caccda53865",
+      "toNode": "581a68abd18df281",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "传入常量"
+    },
+    {
+      "id": "1c3e386668098c79",
+      "fromNode": "581a68abd18df281",
+      "toNode": "f1024d4500768347",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "省略实参"
+    },
+    {
+      "id": "6f5a49ebc2242774",
+      "fromNode": "f1024d4500768347",
+      "toNode": "691bd45966dbf995",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "推导类类型"
+    },
+    {
+      "id": "618564bf52364360",
+      "fromNode": "3846b2affefe5650",
+      "toNode": "63f37af076346cfa",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "按值推导"
+    },
+    {
+      "id": "e8a831d3a07125d5",
+      "fromNode": "63f37af076346cfa",
+      "toNode": "5e36bd36fc2bda79",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "改为引用"
+    },
+    {
+      "id": "5adf51f8f4f7c23c",
+      "fromNode": "5e36bd36fc2bda79",
+      "toNode": "41d733a5430510bd",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "比较候选"
+    },
+    {
+      "id": "da849b9221a5e44e",
+      "fromNode": "24808a804ab9eb8f",
+      "toNode": "289079f0dcadba99",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "提供下标"
+    },
+    {
+      "id": "4e0cc709af6d0fef",
+      "fromNode": "289079f0dcadba99",
+      "toNode": "60fdc9c7cf2f96ef",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "合并结果"
+    }
+  ]
+}

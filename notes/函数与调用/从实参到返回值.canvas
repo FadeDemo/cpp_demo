@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "3faeb9093e236cd4",
+      "type": "group",
+      "label": "选择函数",
+      "x": -35,
+      "y": -35,
+      "width": 1132,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "beb31057c86cab93",
+      "type": "file",
+      "file": "函数与调用/函数声明与参数传递.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "557a8095083340e9",
+      "type": "file",
+      "file": "函数与调用/重载与返回类型推导.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "c0e0ee86a25eeb1d",
+      "type": "group",
+      "label": "保存可调用对象",
+      "x": -35,
+      "y": 440,
+      "width": 1746,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "933a101c7bc98eae",
+      "type": "file",
+      "file": "函数与调用/Lambda 与捕获.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "16a96689182e30de",
+      "type": "file",
+      "file": "函数与调用/函数对象与适配器.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "7cded4c02f3fd224",
+      "type": "file",
+      "file": "函数与调用/可调用对象与包装器.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "71049e4370ce746b",
+      "fromNode": "beb31057c86cab93",
+      "toNode": "557a8095083340e9",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "匹配实参"
+    },
+    {
+      "id": "023e3a6f000e1657",
+      "fromNode": "933a101c7bc98eae",
+      "toNode": "16a96689182e30de",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "调用运算符"
+    },
+    {
+      "id": "21b4ffd42ef59ec4",
+      "fromNode": "16a96689182e30de",
+      "toNode": "7cded4c02f3fd224",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "统一签名"
+    }
+  ]
+}

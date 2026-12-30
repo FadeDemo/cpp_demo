@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "2dcf6b9fc8b15ccf",
+      "type": "group",
+      "label": "遍历和生成",
+      "x": -35,
+      "y": -35,
+      "width": 2360,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "c92c596810de14a9",
+      "type": "file",
+      "file": "迭代器与算法/迭代器类别与距离.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "d2f7a6d4964d67c3",
+      "type": "file",
+      "file": "迭代器与算法/复制、插入与流迭代器.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "c8a8ed22a1e87c48",
+      "type": "file",
+      "file": "迭代器与算法/变换、生成与填充.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "ca888cdd9d051a13",
+      "type": "file",
+      "file": "迭代器与算法/累加、前缀和与归约.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "433a6f0240f2f2e9",
+      "type": "group",
+      "label": "依赖顺序的算法",
+      "x": -35,
+      "y": 440,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "895542127baf59b0",
+      "type": "file",
+      "file": "迭代器与算法/排序、极值与第 k 个元素.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "18b87e2efaa66566",
+      "type": "file",
+      "file": "迭代器与算法/有序区间的上下界.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "7236d13cedc1f171",
+      "type": "file",
+      "file": "迭代器与算法/有序区间的集合运算.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "3512799783f41600",
+      "type": "group",
+      "label": "筛选和重排",
+      "x": -35,
+      "y": 915,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "7f10ed70d04c6627",
+      "type": "file",
+      "file": "迭代器与算法/查找、计数与全称判断.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "c4e69b863414f1ac",
+      "type": "file",
+      "file": "迭代器与算法/移除元素与相邻去重.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "b7a69d33ee8afddd",
+      "type": "file",
+      "file": "迭代器与算法/洗牌、反转与下一个排列.md",
+      "x": 1228,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a0456ab307663d61",
+      "fromNode": "c92c596810de14a9",
+      "toNode": "d2f7a6d4964d67c3",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "选择输出"
+    },
+    {
+      "id": "cb0380aac64f8b36",
+      "fromNode": "d2f7a6d4964d67c3",
+      "toNode": "c8a8ed22a1e87c48",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "变换"
+    },
+    {
+      "id": "c564a139c6427d97",
+      "fromNode": "c8a8ed22a1e87c48",
+      "toNode": "ca888cdd9d051a13",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "归约"
+    },
+    {
+      "id": "8f513e4253aea5fd",
+      "fromNode": "895542127baf59b0",
+      "toNode": "18b87e2efaa66566",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "找边界"
+    },
+    {
+      "id": "fd7ba0f93845f37d",
+      "fromNode": "18b87e2efaa66566",
+      "toNode": "7236d13cedc1f171",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "合并集合"
+    },
+    {
+      "id": "0730252b520c3c96",
+      "fromNode": "7f10ed70d04c6627",
+      "toNode": "c4e69b863414f1ac",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "压缩区间"
+    },
+    {
+      "id": "09a6b0069f6f7618",
+      "fromNode": "c4e69b863414f1ac",
+      "toNode": "b7a69d33ee8afddd",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "改变顺序"
+    }
+  ]
+}

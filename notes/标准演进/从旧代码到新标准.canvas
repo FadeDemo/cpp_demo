@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "8ac02168d85cd5cd",
+      "type": "group",
+      "label": "按年代回查",
+      "x": -35,
+      "y": -35,
+      "width": 2974,
+      "height": 414,
+      "color": "#BC516D"
+    },
+    {
+      "id": "36356a6cc417b54f",
+      "type": "file",
+      "file": "标准演进/C++98 与 C++03.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "e65701397703680b",
+      "type": "file",
+      "file": "标准演进/C++11 语言变化.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "5c758622a368665b",
+      "type": "file",
+      "file": "标准演进/C++11 标准库变化.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "03fac4a27007cdd1",
+      "type": "file",
+      "file": "标准演进/C++14 的推导与字面量.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "043fbefc0516dab3",
+      "type": "file",
+      "file": "标准演进/C++17 的语言与库.md",
+      "x": 2456,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b022afadb4a95c62",
+      "fromNode": "36356a6cc417b54f",
+      "toNode": "e65701397703680b",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "语言变化"
+    },
+    {
+      "id": "0509589bb9a055b8",
+      "fromNode": "e65701397703680b",
+      "toNode": "5c758622a368665b",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "库变化"
+    },
+    {
+      "id": "3e658cada60b0d14",
+      "fromNode": "5c758622a368665b",
+      "toNode": "03fac4a27007cdd1",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "简化声明"
+    },
+    {
+      "id": "bd65f88d245dfb6c",
+      "fromNode": "03fac4a27007cdd1",
+      "toNode": "043fbefc0516dab3",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "推导与调用"
+    }
+  ]
+}

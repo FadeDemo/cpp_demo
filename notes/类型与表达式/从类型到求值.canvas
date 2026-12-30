@@ -1,0 +1,228 @@
+{
+  "nodes": [
+    {
+      "id": "3ed604083572c3af",
+      "type": "group",
+      "label": "数据表示",
+      "x": -35,
+      "y": -35,
+      "width": 2360,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "849aab6ffbba966e",
+      "type": "file",
+      "file": "类型与表达式/常量与字面量.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "5d46d2e2fb8a49e3",
+      "type": "file",
+      "file": "类型与表达式/整数范围与浮点数.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "c281efb4f6042f50",
+      "type": "file",
+      "file": "类型与表达式/隐式转换与显式转换.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "7c0995c5885bfd1a",
+      "type": "file",
+      "file": "类型与表达式/运算符与求值顺序.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "01bb60d019021720",
+      "type": "group",
+      "label": "对象布局",
+      "x": -35,
+      "y": 440,
+      "width": 2360,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "f476ce3561264236",
+      "type": "file",
+      "file": "类型与表达式/数组、指针与字符串.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "f1f4ae091a5e9c72",
+      "type": "file",
+      "file": "类型与表达式/结构体、联合与枚举.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "7789d12be6eb5fa2",
+      "type": "file",
+      "file": "类型与表达式/类型布局与对齐.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "1d3007a434b8be53",
+      "type": "file",
+      "file": "类型与表达式/指向成员的指针.md",
+      "x": 1842,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "671ed5357284abd2",
+      "type": "group",
+      "label": "表达式与声明",
+      "x": -35,
+      "y": 915,
+      "width": 2360,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "35e3139d1713fd16",
+      "type": "file",
+      "file": "类型与表达式/const 与 volatile.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "b42b65aeff4d9879",
+      "type": "file",
+      "file": "类型与表达式/常量表达式与静态断言.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "d01d1acb88966ea8",
+      "type": "file",
+      "file": "类型与表达式/表达式的值类别.md",
+      "x": 1228,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "098ffcb30462574d",
+      "type": "file",
+      "file": "类型与表达式/auto 与 decltype.md",
+      "x": 1842,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7ae2a3e088fe3c48",
+      "fromNode": "849aab6ffbba966e",
+      "toNode": "5d46d2e2fb8a49e3",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "看范围"
+    },
+    {
+      "id": "b37176beabc42e83",
+      "fromNode": "5d46d2e2fb8a49e3",
+      "toNode": "c281efb4f6042f50",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "转换"
+    },
+    {
+      "id": "11d36f037450bf1a",
+      "fromNode": "c281efb4f6042f50",
+      "toNode": "7c0995c5885bfd1a",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "参与运算"
+    },
+    {
+      "id": "529a2bb9e884a915",
+      "fromNode": "f476ce3561264236",
+      "toNode": "f1f4ae091a5e9c72",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "组合字段"
+    },
+    {
+      "id": "3d67d528ebb3646c",
+      "fromNode": "f1f4ae091a5e9c72",
+      "toNode": "7789d12be6eb5fa2",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "检查大小"
+    },
+    {
+      "id": "04492481e00b0966",
+      "fromNode": "7789d12be6eb5fa2",
+      "toNode": "1d3007a434b8be53",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "定位成员"
+    },
+    {
+      "id": "c6f9390f5cea0f62",
+      "fromNode": "35e3139d1713fd16",
+      "toNode": "b42b65aeff4d9879",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "常量求值"
+    },
+    {
+      "id": "5e96eaae3b62d8c2",
+      "fromNode": "b42b65aeff4d9879",
+      "toNode": "d01d1acb88966ea8",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "看值类别"
+    },
+    {
+      "id": "33d7223f54ecdf27",
+      "fromNode": "d01d1acb88966ea8",
+      "toNode": "098ffcb30462574d",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "推导类型"
+    }
+  ]
+}

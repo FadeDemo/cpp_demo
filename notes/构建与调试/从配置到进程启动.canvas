@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "cde80e79070fe82b",
+      "type": "group",
+      "label": "编辑器",
+      "x": -35,
+      "y": -35,
+      "width": 1746,
+      "height": 414,
+      "color": "#BC516D"
+    },
+    {
+      "id": "3a475b821c4f6a3a",
+      "type": "file",
+      "file": "构建与调试/CLion 工具链与文件大小限制.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "4ded1867e996501b",
+      "type": "file",
+      "file": "构建与调试/VS Code 配置与调试 CMake 项目.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "153805a1bfcfb4a1",
+      "type": "file",
+      "file": "构建与调试/clangd 与格式化工具.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "ccca0c36cbbeeb20",
+      "type": "group",
+      "label": "配置与链接",
+      "x": -35,
+      "y": 440,
+      "width": 2360,
+      "height": 414,
+      "color": "#BC516D"
+    },
+    {
+      "id": "366e35591b759d58",
+      "type": "file",
+      "file": "构建与调试/CMake 目标与配置选项.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "b60fd81099be5881",
+      "type": "file",
+      "file": "构建与调试/find_package 与动态库路径.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "4d2676d6b231afb3",
+      "type": "file",
+      "file": "构建与调试/头文件目录与链接依赖.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "93a1483d3764f27a",
+      "type": "file",
+      "file": "构建与调试/Windows 下查找 Boost.md",
+      "x": 1842,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "b0866185970ce989",
+      "type": "group",
+      "label": "编译器与运行",
+      "x": -35,
+      "y": 915,
+      "width": 1132,
+      "height": 414,
+      "color": "#BC516D"
+    },
+    {
+      "id": "f1a97e7f908d1697",
+      "type": "file",
+      "file": "构建与调试/编译选项与 GDB.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    },
+    {
+      "id": "e86d9dc9273bb3c1",
+      "type": "file",
+      "file": "构建与调试/前导零计数.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#BC516D"
+    }
+  ],
+  "edges": [
+    {
+      "id": "037e9c9f244468ed",
+      "fromNode": "3a475b821c4f6a3a",
+      "toNode": "4ded1867e996501b",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "选择目标"
+    },
+    {
+      "id": "ebb3738d0198c776",
+      "fromNode": "4ded1867e996501b",
+      "toNode": "153805a1bfcfb4a1",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "代码提示"
+    },
+    {
+      "id": "5307c0118b62fbac",
+      "fromNode": "366e35591b759d58",
+      "toNode": "b60fd81099be5881",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "查找包"
+    },
+    {
+      "id": "fbaaa6b648501962",
+      "fromNode": "b60fd81099be5881",
+      "toNode": "4d2676d6b231afb3",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "传递依赖"
+    },
+    {
+      "id": "4722303ffb75b539",
+      "fromNode": "4d2676d6b231afb3",
+      "toNode": "93a1483d3764f27a",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "排查实例"
+    },
+    {
+      "id": "0e72925a4b7219d2",
+      "fromNode": "f1a97e7f908d1697",
+      "toNode": "e86d9dc9273bb3c1",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "查内建函数"
+    }
+  ]
+}

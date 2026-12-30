@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "23f1de80ee92298a",
+      "type": "group",
+      "label": "处理文本",
+      "x": -35,
+      "y": -35,
+      "width": 1746,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "7c1ca10fee7f1ed4",
+      "type": "file",
+      "file": "字符串与匹配/字符串与只读视图.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "4bb3b7e3c1ff08f0",
+      "type": "file",
+      "file": "字符串与匹配/查找与截取子串.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "01eac40464b6135c",
+      "type": "file",
+      "file": "字符串与匹配/字符串增删与容量.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "a3db8b684cadf0d0",
+      "type": "group",
+      "label": "识别和转换",
+      "x": -35,
+      "y": 440,
+      "width": 2360,
+      "height": 414,
+      "color": "#B57419"
+    },
+    {
+      "id": "d4181b51d1c81694",
+      "type": "file",
+      "file": "字符串与匹配/字符分类与大小写.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "067c28987f4c4b7e",
+      "type": "file",
+      "file": "字符串与匹配/正则匹配与搜索.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "87c4068e80b79f6e",
+      "type": "file",
+      "file": "字符串与匹配/数字与字符串互转.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    },
+    {
+      "id": "f665ed9416fb2e9e",
+      "type": "file",
+      "file": "字符串与匹配/Boost lexical_cast.md",
+      "x": 1842,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#B57419"
+    }
+  ],
+  "edges": [
+    {
+      "id": "83a5519afbf597a8",
+      "fromNode": "7c1ca10fee7f1ed4",
+      "toNode": "4bb3b7e3c1ff08f0",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "找到位置"
+    },
+    {
+      "id": "d6d362adf5c706ab",
+      "fromNode": "4bb3b7e3c1ff08f0",
+      "toNode": "01eac40464b6135c",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "修改内容"
+    },
+    {
+      "id": "75b97a64938d7c43",
+      "fromNode": "d4181b51d1c81694",
+      "toNode": "067c28987f4c4b7e",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "匹配片段"
+    },
+    {
+      "id": "5fb4ccf3cebe17b3",
+      "fromNode": "067c28987f4c4b7e",
+      "toNode": "87c4068e80b79f6e",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "转成数字"
+    },
+    {
+      "id": "a36d22985471e31d",
+      "fromNode": "87c4068e80b79f6e",
+      "toNode": "f665ed9416fb2e9e",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "对照另一种转换"
+    }
+  ]
+}

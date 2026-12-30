@@ -1,0 +1,210 @@
+{
+  "nodes": [
+    {
+      "id": "0553fba0a996b530",
+      "type": "group",
+      "label": "源文件如何组成程序",
+      "x": -35,
+      "y": -35,
+      "width": 2974,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "ccf04db45c11c0a3",
+      "type": "file",
+      "file": "程序与声明/程序入口与语句.md",
+      "x": 0,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "177e4e1b3b8141c5",
+      "type": "file",
+      "file": "程序与声明/预处理与宏替换.md",
+      "x": 614,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "e2d7dc27e2980ded",
+      "type": "file",
+      "file": "程序与声明/头文件与前向声明.md",
+      "x": 1228,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "85a8ea508855ae96",
+      "type": "file",
+      "file": "程序与声明/翻译单元与单一定义规则.md",
+      "x": 1842,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "a13fcca0ac681fc5",
+      "type": "file",
+      "file": "程序与声明/存储期与链接性.md",
+      "x": 2456,
+      "y": 0,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "a6405acdeb4c3728",
+      "type": "group",
+      "label": "名字指向谁",
+      "x": -35,
+      "y": 440,
+      "width": 2360,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "a34499c69f017327",
+      "type": "file",
+      "file": "程序与声明/标识符与类型别名.md",
+      "x": 0,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "3bd5510bccdd8213",
+      "type": "file",
+      "file": "程序与声明/命名空间与 using.md",
+      "x": 614,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "aa68177d30323aff",
+      "type": "file",
+      "file": "程序与声明/限定与非限定名称查找.md",
+      "x": 1228,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "2f3f1ae2f3e5b867",
+      "type": "file",
+      "file": "程序与声明/参数依赖查找与隐藏友元.md",
+      "x": 1842,
+      "y": 475,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "44d255cebfc91754",
+      "type": "group",
+      "label": "执行程序",
+      "x": -35,
+      "y": 915,
+      "width": 1132,
+      "height": 414,
+      "color": "#3879C6"
+    },
+    {
+      "id": "8f05d45fd6795679",
+      "type": "file",
+      "file": "程序与声明/分支与循环.md",
+      "x": 0,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    },
+    {
+      "id": "8dc12ffd86e582b6",
+      "type": "file",
+      "file": "程序与声明/按头文件查标准库.md",
+      "x": 614,
+      "y": 950,
+      "width": 448,
+      "height": 344,
+      "color": "#3879C6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5ac55ebd8587da92",
+      "fromNode": "ccf04db45c11c0a3",
+      "toNode": "177e4e1b3b8141c5",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "展开"
+    },
+    {
+      "id": "2eec1b267002b741",
+      "fromNode": "177e4e1b3b8141c5",
+      "toNode": "e2d7dc27e2980ded",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "引入声明"
+    },
+    {
+      "id": "1686f2251b7d29f7",
+      "fromNode": "e2d7dc27e2980ded",
+      "toNode": "85a8ea508855ae96",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "检查定义"
+    },
+    {
+      "id": "e8c9c7ec05fbf16b",
+      "fromNode": "85a8ea508855ae96",
+      "toNode": "a13fcca0ac681fc5",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "确定链接"
+    },
+    {
+      "id": "68a7aaa31b59949f",
+      "fromNode": "a34499c69f017327",
+      "toNode": "3bd5510bccdd8213",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "限定作用域"
+    },
+    {
+      "id": "1e2f1da00ed998c9",
+      "fromNode": "3bd5510bccdd8213",
+      "toNode": "aa68177d30323aff",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "查找"
+    },
+    {
+      "id": "ddf51d6afa6a83bc",
+      "fromNode": "aa68177d30323aff",
+      "toNode": "2f3f1ae2f3e5b867",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "加上关联候选"
+    },
+    {
+      "id": "8e7d67a9ec1fcfdf",
+      "fromNode": "8f05d45fd6795679",
+      "toNode": "8dc12ffd86e582b6",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "选择库接口"
+    }
+  ]
+}
